@@ -1,0 +1,16 @@
+{
+	"servers": {
+		"local-upgrade-assistant": {
+			"type": "stdio",
+			"command": "python",
+			"args": [
+				"upgrade_mcp_server.py"
+			]
+		},
+		"Microsoft Learn MCP": {
+			"url": "https://learn.microsoft.com/api/mcp",
+			"type": "http"
+		}
+	},
+	"inputs": []
+}

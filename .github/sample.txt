@@ -1,0 +1,1 @@
+Apply changes in files as discussed in #file:upgrade_Table_Extensions_rules_V2.md
